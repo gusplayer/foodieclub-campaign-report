@@ -1,7 +1,9 @@
+import { Header } from './sections/Header.jsx';
+
 export default function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center text-ink-3 text-sm">
-      Loading…
+    <div className="mx-auto max-w-[1180px] px-10 py-12">
+      <Header />
     </div>
   );
 }
