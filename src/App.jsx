@@ -1,6 +1,7 @@
 import { Header } from './sections/Header.jsx';
 import { Summary } from './sections/Summary.jsx';
 import { SentimentComparison } from './sections/SentimentComparison.jsx';
+import { CampaignActivity } from './sections/CampaignActivity.jsx';
 
 export default function App() {
   return (
@@ -8,6 +9,7 @@ export default function App() {
       <Header />
       <Summary />
       <SentimentComparison />
+      <CampaignActivity />
     </div>
   );
 }
